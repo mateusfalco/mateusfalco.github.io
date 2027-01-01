@@ -9,6 +9,7 @@ listing:
   fields: [image, title, subtitle, description, categories]
   sort: false
   categories: true
+  max-description-length: 400
   image-height: 160px
 ---
 
@@ -23,9 +24,9 @@ Os códigos públicos estão no meu [GitHub](https://github.com/mateusfalco).
 ::: {.omics-grid}
 
 ::: {.omics-card}
-[WES]{.omics-tag}
+[WES | WGS]{.omics-tag}
 
-**Sequenciamento de exoma**
+**Exoma e genoma**
 
 Variantes germinativas e somáticas, incluindo análises *tumor-only*.
 :::
@@ -36,6 +37,38 @@ Variantes germinativas e somáticas, incluindo análises *tumor-only*.
 **Transcriptômica**
 
 Quantificação de expressão e expressão diferencial.
+:::
+
+::: {.omics-card}
+[miRNA | lncRNA]{.omics-tag}
+
+**RNAs não codificantes**
+
+Expressão e eixos regulatórios entre espécies.
+:::
+
+::: {.omics-card}
+[Espacial]{.omics-tag}
+
+**Transcriptômica espacial**
+
+Expressão gênica no contexto do tecido tumoral.
+:::
+
+::: {.omics-card}
+[Deconvolução]{.omics-tag}
+
+**Microambiente imune**
+
+Estimativa da composição imune tumoral a partir de RNA-seq.
+:::
+
+::: {.omics-card}
+[Multiômica]{.omics-tag}
+
+**Integração de dados**
+
+Camadas moleculares e variáveis clínicas em conjunto.
 :::
 
 ::: {.omics-card}

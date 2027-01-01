@@ -1,27 +1,55 @@
 # Cartões da página "Projetos". Campos: title, subtitle, description, categories,
 # path (link, opcional) e image. A ordem deste arquivo é a ordem na página.
-- title: Pipeline Tumor-Only para WES
-  subtitle: Desenvolvimento de pipeline
+- title: nf-TOSCA
+  subtitle: Pipeline tumor-only para WES
   description: >-
-    Pipeline para identificação de variantes somáticas em sequenciamento de
-    exoma completo (WES) de amostras tumorais sem par normal: controle de
-    qualidade, alinhamento, chamada e filtragem de variantes e anotação.
-  categories: [Pipeline, WES, Oncologia, Variant calling]
+    Pipeline aberto em Nextflow DSL2 para chamada de variantes somáticas sem par
+    normal, baseado no fluxo NCI-GDC DR45, com mascaramento de ruído técnico e
+    filtragem por bases populacionais brasileiras (ABraOM e DNABR). Preprint
+    em revisão na BMC Bioinformatics.
+  categories: [Pipeline, Nextflow, WES, Oncologia, Variant calling]
+  path: https://github.com/mateusfalco/nf-tosca
   image: assets/projetos/tumor-only-wes.svg
-- title: Câncer de Mama
-  subtitle: Análise de dados
+- title: DNAzip
+  subtitle: Compressão genômica sem perdas
   description: >-
-    Processamento, análise e interpretação de dados ômicos de câncer de mama,
-    da avaliação de qualidade à identificação de alterações de interesse.
-  categories: [Oncologia, Genômica]
-  image: assets/projetos/cancer-mama.svg
+    Ferramenta de compressão lossless de arquivos FASTQ. No WGS GIAB HG002
+    (NovaSeq 35x), reduziu 374 GB para 12,5 GB (96,7%): 82% menor que gzip, com
+    descompressão 16% mais rápida que gunzip. Código ainda não público.
+  categories: [Software, WGS]
+  image: assets/projetos/dnazip.svg
+- title: Start Bioinfo '26
+  subtitle: Do Zero ao Pipeline
+  description: >-
+    Repositório educacional aberto, com GitHub Codespaces e fluxos reprodutíveis
+    em Linux, Conda/Micromamba, containers e Nextflow.
+  categories: [Ensino, Nextflow, Linux]
+  path: https://github.com/mateusfalco/start_bioinfo_26
+  image: assets/projetos/start-bioinfo.svg
+- title: ouroborus-hpc
+  subtitle: HPC e Linux
+  description: >-
+    Automação, reprodutibilidade e configuração de fluxos computacionais em
+    ambientes de alto desempenho.
+  categories: [HPC, Linux]
+  path: https://github.com/mateusfalco/ouroborus-hpc
+  image: assets/projetos/ouroborus-hpc.svg
 - title: Melanoma
-  subtitle: Análise de dados
+  subtitle: LOE · EPM/Unifesp · 2026–atual
   description: >-
-    Processamento, análise e interpretação de dados ômicos de melanoma,
-    da avaliação de qualidade à identificação de alterações de interesse.
-  categories: [Oncologia, Genômica]
+    Análise integrativa de bulk RNA-seq, miRNA/lncRNA e transcriptômica espacial
+    para investigar dormência tumoral, regulação epigenética e progressão do
+    melanoma, com deconvolução imune e comparação entre camundongo e humano.
+  categories: [Oncologia, Transcriptômica, Epigenética]
   image: assets/projetos/melanoma.svg
+- title: Câncer de Mama
+  subtitle: Doutorado · Unicentro · 2022–2026
+  description: >-
+    Genômica somática em exomas, integração clínico-genômica e priorização
+    funcional de variantes em vias de evasão da morte celular, com desenho de
+    sondas TaqMan para validação experimental.
+  categories: [Oncologia, Genômica, WES]
+  image: assets/projetos/cancer-mama.svg
 - title: Câncer de Próstata
   subtitle: Análise de dados
   description: >-
@@ -58,7 +86,7 @@
 - title: Programa Genomas Paraná
   subtitle: NAPI Genômica · Unicentro · IPEC · 2022–2026
   description: >-
-    Atuação em bancada (wetlab) e bioinformática no Instituto de Pesquisa em
+    Atuação em bancada (wetlab) e bioinformática no Instituto para Pesquisa do
     Câncer (IPEC) de Guarapuava, com sequenciamento de nova geração e análise
     de dados genômicos.
   categories: [Genômica, NGS, Oncologia]
