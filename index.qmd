@@ -171,7 +171,7 @@ Celepar · Londrina, PR
 ::: {.timeline}
 
 ::: {.timeline-item}
-[2026]{.timeline-date}
+[Concluído em dez/2026]{.timeline-date}
 
 **Doutorado em Ciências Farmacêuticas**<br>
 Universidade Estadual do Centro-Oeste (Unicentro)<br>
@@ -180,14 +180,14 @@ Orientação: Prof. Dr. David Livingstone Alves Figueiredo · Bolsa Fundação A
 :::
 
 ::: {.timeline-item}
-[2025]{.timeline-date}
+[Concluído em 2025]{.timeline-date}
 
 **MBA em Data Science & Analytics**<br>
 Universidade de São Paulo (USP/Esalq)
 :::
 
 ::: {.timeline-item}
-[2010]{.timeline-date}
+[Concluído em 2010]{.timeline-date}
 
 **Mestrado em Microbiologia**<br>
 Universidade Estadual de Londrina (UEL)<br>
@@ -195,7 +195,7 @@ Orientação: Profa. Dra. Sueli Fumie Yamada Ogatta · Bolsa CAPES
 :::
 
 ::: {.timeline-item}
-[2007]{.timeline-date}
+[Concluído em 2007]{.timeline-date}
 
 **Bacharelado em Biomedicina**<br>
 Universidade Estadual de Londrina (UEL)<br>
