@@ -146,7 +146,7 @@ Celepar · Londrina, Brazil
 ::: {.timeline}
 
 ::: {.timeline-item}
-[2026]{.timeline-date}
+[Completed Dec 2026]{.timeline-date}
 
 **PhD in Pharmaceutical Sciences**<br>
 Universidade Estadual do Centro-Oeste (Unicentro)<br>
@@ -155,14 +155,14 @@ Advisor: Prof. David Livingstone Alves Figueiredo
 :::
 
 ::: {.timeline-item}
-[2025]{.timeline-date}
+[Completed 2025]{.timeline-date}
 
 **MBA in Data Science & Analytics**<br>
 University of São Paulo (USP/Esalq)
 :::
 
 ::: {.timeline-item}
-[2010]{.timeline-date}
+[Completed 2010]{.timeline-date}
 
 **MSc in Microbiology**<br>
 State University of Londrina (UEL)<br>
@@ -170,7 +170,7 @@ Advisor: Prof. Sueli Fumie Yamada Ogatta
 :::
 
 ::: {.timeline-item}
-[2007]{.timeline-date}
+[Completed 2007]{.timeline-date}
 
 **BSc in Biomedicine**<br>
 State University of Londrina (UEL)<br>

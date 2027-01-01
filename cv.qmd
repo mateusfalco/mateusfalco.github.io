@@ -21,10 +21,10 @@ Bioinformata e pesquisador com doutorado em Ciências Farmacêuticas, mestrado e
 
 ## Formação
 
-- **Doutorado em Ciências Farmacêuticas** — Universidade Estadual do Centro-Oeste (Unicentro), 2026. Tese: *Reprodutibilidade Analítica na Genômica Somática do Câncer de Mama: Mapeamento de Variantes na Evasão da Morte Celular*. Orientação: Prof. Dr. David Livingstone Alves Figueiredo. Bolsa Fundação Araucária.
-- **MBA em Data Science & Analytics** — Universidade de São Paulo (USP/Esalq), 2025.
-- **Mestrado em Microbiologia** — Universidade Estadual de Londrina (UEL), 2010. Orientação: Profa. Dra. Sueli Fumie Yamada Ogatta. Bolsa CAPES.
-- **Bacharelado em Biomedicina** (Microbiologia e Biologia Molecular) — Universidade Estadual de Londrina (UEL), 2007.
+- **Doutorado em Ciências Farmacêuticas** — Universidade Estadual do Centro-Oeste (Unicentro). Concluído em dezembro de 2026. Tese: *Reprodutibilidade Analítica na Genômica Somática do Câncer de Mama: Mapeamento de Variantes na Evasão da Morte Celular*. Orientação: Prof. Dr. David Livingstone Alves Figueiredo. Bolsa Fundação Araucária.
+- **MBA em Data Science & Analytics** — Universidade de São Paulo (USP/Esalq). Concluído em 2025.
+- **Mestrado em Microbiologia** — Universidade Estadual de Londrina (UEL). Concluído em 2010. Orientação: Profa. Dra. Sueli Fumie Yamada Ogatta. Bolsa CAPES.
+- **Bacharelado em Biomedicina** (Microbiologia e Biologia Molecular) — Universidade Estadual de Londrina (UEL). Concluído em 2007.
 
 ## Experiência
 
