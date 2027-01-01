@@ -3,9 +3,9 @@ title: "Mateus Falco"
 pagetitle: "Bioinformatics and Genomics"
 lang: en
 open-graph:
-  description: "Biomedical Scientist, PhD candidate in Pharmaceutical Sciences and founder of Genobit. Bioinformatics, computational biology and genomics."
+  description: "Bioinformatician, PhD in Pharmaceutical Sciences and founder of Genobit. Transcriptomics, cancer genomics, multi-omics and reproducible pipelines."
 twitter-card:
-  description: "Biomedical Scientist, PhD candidate in Pharmaceutical Sciences and founder of Genobit. Bioinformatics, computational biology and genomics."
+  description: "Bioinformatician, PhD in Pharmaceutical Sciences and founder of Genobit. Transcriptomics, cancer genomics, multi-omics and reproducible pipelines."
 image: ../profile.jpg
 image-alt: "Photo of Mateus Falco"
 about:
@@ -35,6 +35,9 @@ about:
     - icon: person-badge
       text: ORCID
       href: https://orcid.org/0000-0002-0210-2612
+    - icon: journal-bookmark
+      text: Lattes
+      href: http://lattes.cnpq.br/6393746504881064
     - icon: mortarboard
       text: Google Scholar
       href: https://scholar.google.com/citations?user=mQW0aJYAAAAJ
@@ -42,17 +45,43 @@ about:
 
 ::: {#about}
 
-[Bioinformatics · Genomics · Scalable pipelines]{.hero-tagline}
+[Transcriptomics · Cancer genomics · Reproducible pipelines]{.hero-tagline}
 
 [[[<i class="bi bi-diagram-3"></i> Nextflow Ambassador]{.badge-pill}](https://www.nextflow.io/our_ambassadors.html)
 [<i class="bi bi-rocket-takeoff"></i> Founder of Genobit]{.badge-pill}
-[<i class="bi bi-mortarboard"></i> PhD candidate · Unicentro]{.badge-pill}]{.hero-badges}
+[<i class="bi bi-mortarboard"></i> PhD in Pharmaceutical Sciences]{.badge-pill}]{.hero-badges}
 
-I am a Biomedical Scientist specialized in microbiology and molecular biology, currently a PhD candidate in Pharmaceutical Sciences at Unicentro (Brazil) and enrolled in an MBA in Data Science & Analytics at USP/Esalq. I currently hold a TT5 position (Technical Training, level 5) in Bioinformatics at the Laboratory of Ontogeny and Epigenetics, Department of Pharmacy, Federal University of São Paulo (Unifesp). I have also taught clinical immunology, clinical bacteriology and clinical biochemistry at Centro Universitário Uniguairacá.
+I am a bioinformatician and researcher based in São Paulo, Brazil, with a PhD in Pharmaceutical Sciences (Unicentro), an MSc in Microbiology and a BSc in Biomedicine (UEL), plus an MBA in Data Science & Analytics (USP/Esalq). I currently hold a FAPESP TT-5 fellowship at the Laboratory of Ontogeny and Epigenetics (LOE), Department of Pharmacology, Escola Paulista de Medicina (Unifesp), where I integrate RNA-seq, non-coding RNA and spatial transcriptomics data to study melanoma.
 
-My research and technical work focus on **bioinformatics, computational biology and genomics**. I am especially interested in building and optimizing scalable workflows for complex biological data, and in developing pipelines for tumor genomics and variant calling.
+I work with **transcriptomics, somatic genomics, multi-omics integration, tumor immune microenvironment deconvolution and machine learning** for biological data. My doctoral research addressed analytical reproducibility in breast cancer somatic genomics and led to **[nf-TOSCA](https://github.com/mateusfalco/nf-tosca)**, an open pipeline for tumor-only variant calling.
 
-I am the founder of **[Genobit](https://www.genobit.net)**, a startup providing computational solutions for biological data, and a **[Nextflow Ambassador](https://www.nextflow.io/our_ambassadors.html)**, helping the community adopt this essential tool for reproducible bioinformatics.
+I am the founder of **[Genobit](https://www.genobit.net)**, a startup providing computational solutions for biological data, and a **[Nextflow Ambassador](https://www.nextflow.io/our_ambassadors.html)** in Brazil, promoting computational reproducibility through courses, events and outreach.
+
+:::
+
+## Skills {.section-title}
+
+::: {.grid .highlights}
+
+::: {.g-col-12 .g-col-md-6 .highlight-card}
+#### <i class="bi bi-activity"></i> Transcriptomics and omics
+Bulk RNA-seq, miRNA and lncRNA, spatial transcriptomics, tumor immune deconvolution, mouse-human orthology, WES/WGS, variant annotation, functional enrichment, metagenomics and multi-omics integration.
+:::
+
+::: {.g-col-12 .g-col-md-6 .highlight-card}
+#### <i class="bi bi-code-slash"></i> Programming, statistics and ML
+R (Tidyverse, Bioconductor), Python, Bash and SQL, with statistical modeling, scientific visualization and machine learning. Basic Rust and Julia.
+:::
+
+::: {.g-col-12 .g-col-md-6 .highlight-card}
+#### <i class="bi bi-diagram-3"></i> Pipelines, Linux and HPC
+Nextflow (DSL2, nf-core), Snakemake, Docker, Apptainer, Conda/Micromamba, renv and Git. Linux administration, Slurm clusters and cloud (GCP, OCI and AWS).
+:::
+
+::: {.g-col-12 .g-col-md-6 .highlight-card}
+#### <i class="bi bi-droplet-half"></i> Biology and wet lab
+Cell and molecular biology, oncology, clinical immunology and microbiology. Hands-on PCR, sequencing, microbial culture and TaqMan probe design.
+:::
 
 :::
 
@@ -66,10 +95,11 @@ I am the founder of **[Genobit](https://www.genobit.net)**, a startup providing 
 ::: {.timeline}
 
 ::: {.timeline-item .current}
-[Current]{.timeline-date}
+[2026 – present]{.timeline-date}
 
-**TT5 · Technical Training Fellowship (level 5) in Bioinformatics**<br>
-Laboratory of Ontogeny and Epigenetics · Department of Pharmacy, Unifesp
+**Bioinformatics Researcher · FAPESP TT-5 Fellow**<br>
+Laboratory of Ontogeny and Epigenetics (LOE) · Pharmacology, EPM/Unifesp<br>
+Supervisor: Prof. Miriam Galvonas Jasiulionis
 :::
 
 ::: {.timeline-item .current}
@@ -80,24 +110,31 @@ Genobit · Biological Data Solutions
 :::
 
 ::: {.timeline-item .current}
-[Current]{.timeline-date}
+[2024 – present]{.timeline-date}
 
-**Nextflow Ambassador**<br>
-Nextflow community · Seqera
+**Nextflow Ambassador (Brazil)**<br>
+Seqera · Nextflow and nf-core community
 :::
 
 ::: {.timeline-item}
 [2022 – 2026]{.timeline-date}
 
-**Bioinformatics and wet lab**<br>
-Genomas Paraná Program · NAPI Genômica, Unicentro and IPEC
+**Doctoral Researcher and Level II Technician**<br>
+Fundação Araucária · Genomas Paraná (NAPI Genômica), Unicentro and IPEC
 :::
 
 ::: {.timeline-item}
-[Previous]{.timeline-date}
+[Oct 2024 – May 2026]{.timeline-date}
 
-**Lecturer**<br>
-Centro Universitário Uniguairacá · clinical immunology, bacteriology and biochemistry
+**Assistant Professor I and Online Tutor**<br>
+Centro Universitário Uniguairacá · Clinical Immunology, Clinical Bacteriology and Basic Biochemistry
+:::
+
+::: {.timeline-item}
+[2012 – 2013]{.timeline-date}
+
+**Computer Network Technician (Linux)**<br>
+Celepar · Londrina, Brazil
 :::
 
 :::
@@ -108,38 +145,41 @@ Centro Universitário Uniguairacá · clinical immunology, bacteriology and bioc
 
 ::: {.timeline}
 
-::: {.timeline-item .current}
-[Ongoing]{.timeline-date}
+::: {.timeline-item}
+[2026]{.timeline-date}
 
 **PhD in Pharmaceutical Sciences**<br>
-Universidade Estadual do Centro-Oeste (Unicentro)
+Universidade Estadual do Centro-Oeste (Unicentro)<br>
+Thesis on analytical reproducibility in breast cancer somatic genomics and variants in cell death evasion<br>
+Advisor: Prof. David Livingstone Alves Figueiredo
 :::
 
-::: {.timeline-item .current}
-[Ongoing]{.timeline-date}
+::: {.timeline-item}
+[2025]{.timeline-date}
 
 **MBA in Data Science & Analytics**<br>
 University of São Paulo (USP/Esalq)
 :::
 
 ::: {.timeline-item}
-[Completed]{.timeline-date}
+[2010]{.timeline-date}
 
 **MSc in Microbiology**<br>
-State University of Londrina (UEL)
+State University of Londrina (UEL)<br>
+Advisor: Prof. Sueli Fumie Yamada Ogatta
 :::
 
 ::: {.timeline-item}
-[Completed]{.timeline-date}
+[2007]{.timeline-date}
 
 **BSc in Biomedicine**<br>
-State University of Londrina (UEL)
+State University of Londrina (UEL)<br>
+Microbiology and Molecular Biology
 :::
 
 :::
 :::
 
 :::
-
 
 Publications are listed on the [publications page](../publicacoes.qmd) and on [Google Scholar](https://scholar.google.com/citations?user=mQW0aJYAAAAJ).

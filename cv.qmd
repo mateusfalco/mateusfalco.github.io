@@ -1,46 +1,99 @@
 ---
-title: "Mateus Lucas Falco"
-subtitle: "Cientista Biomédico · Bioinformática e Genômica"
+title: "Mateus Lucas Falco, PhD"
+subtitle: "Bioinformata · Transcriptômica, Genômica do Câncer e Pipelines Reprodutíveis"
 format:
   typst:
     papersize: a4
     margin:
-      x: 2cm
-      y: 1.8cm
-    fontsize: 10pt
+      x: 1.7cm
+      y: 1.4cm
+    fontsize: 9.5pt
     output-file: cv-mateus-falco.pdf
 ---
 
-[matlucfalco@gmail.com](mailto:matlucfalco@gmail.com) · [mateusfalco.github.io](https://mateusfalco.github.io) · ORCID [0000-0002-0210-2612](https://orcid.org/0000-0002-0210-2612) · [linkedin.com/in/mateusfalco](https://www.linkedin.com/in/mateusfalco/)
+São Paulo, SP, Brasil · [matlucfalco@gmail.com](mailto:matlucfalco@gmail.com) · [mateusfalco.github.io](https://mateusfalco.github.io) · [github.com/mateusfalco](https://github.com/mateusfalco) · [linkedin.com/in/mateusfalco](https://www.linkedin.com/in/mateusfalco/)
+
+[Lattes](http://lattes.cnpq.br/6393746504881064) · ORCID [0000-0002-0210-2612](https://orcid.org/0000-0002-0210-2612) · Web of Science HSG-2698-2023 · Scopus 60014575600
 
 ## Resumo
 
-Cientista Biomédico com especialização em microbiologia e biologia molecular, doutorando em Ciências Farmacêuticas (Unicentro) e MBA em Data Science & Analytics (USP/Esalq). TT5 em Bioinformática no Laboratório de Ontogenia e Epigenética (Departamento de Farmácia, Unifesp). Atuação em bioinformática, biologia computacional e genômica, com foco em fluxos de trabalho escaláveis, genômica tumoral e variant calling. Fundador da Genobit e Nextflow Ambassador.
+Bioinformata e pesquisador com doutorado em Ciências Farmacêuticas, mestrado em Microbiologia e graduação em Biomedicina, com formação complementar em Data Science & Analytics (USP/Esalq). Experiência em transcriptômica (bulk RNA-seq, ncRNAs e espacial), genômica somática, integração multiômica, deconvolução do microambiente imune tumoral e aprendizado de máquina aplicado a dados biológicos. Atuação diária com R, Python, Bash e ambientes Linux/HPC no desenvolvimento de pipelines reprodutíveis. Base em biologia celular e molecular, oncologia e imunologia, com prática em PCR, sequenciamento e cultura microbiológica.
 
 ## Formação
 
-- **Doutorado em Ciências Farmacêuticas** — Universidade Estadual do Centro-Oeste (Unicentro). Em andamento.
-- **MBA em Data Science & Analytics** — USP/Esalq. Em andamento.
-- **Mestrado em Microbiologia** — Universidade Estadual de Londrina (UEL).
-- **Graduação em Biomedicina** — Universidade Estadual de Londrina (UEL).
+- **Doutorado em Ciências Farmacêuticas** — Universidade Estadual do Centro-Oeste (Unicentro), 2026. Tese: *Reprodutibilidade Analítica na Genômica Somática do Câncer de Mama: Mapeamento de Variantes na Evasão da Morte Celular*. Orientação: Prof. Dr. David Livingstone Alves Figueiredo. Bolsa Fundação Araucária.
+- **MBA em Data Science & Analytics** — Universidade de São Paulo (USP/Esalq), 2025.
+- **Mestrado em Microbiologia** — Universidade Estadual de Londrina (UEL), 2010. Orientação: Profa. Dra. Sueli Fumie Yamada Ogatta. Bolsa CAPES.
+- **Bacharelado em Biomedicina** (Microbiologia e Biologia Molecular) — Universidade Estadual de Londrina (UEL), 2007.
 
-## Atuação
+## Experiência
 
-- **TT5 · Treinamento Técnico nível 5 em Bioinformática** — Laboratório de Ontogenia e Epigenética, Departamento de Farmácia, Universidade Federal de São Paulo (Unifesp). Atual.
-- **Fundador** — Genobit, Soluções em Dados Biológicos (startup incubada na INTEG/Unicentro). [www.genobit.net](https://www.genobit.net) · [contato@genobit.net](mailto:contato@genobit.net)
-- **Nextflow Ambassador** — Seqera / comunidade Nextflow. [nextflow.io/our_ambassadors](https://www.nextflow.io/our_ambassadors.html)
-- **Bioinformática e bancada** — Programa Genomas Paraná (NAPI Genômica, Unicentro, IPEC Guarapuava). 2022–2026.
-- **Professor** — Centro Universitário Uniguairacá: imunologia clínica, bacteriologia clínica e bioquímica clínica. Anterior.
+**Pesquisador em Bioinformática (Bolsista FAPESP TT-5)** · 2026 – atual\
+Laboratório de Ontogenia e Epigenética (LOE), Farmacologia, EPM/Unifesp. Supervisão: Profa. Dra. Miriam Galvonas Jasiulionis.
+
+- Análises integrativas de bulk RNA-seq, miRNA/lncRNA e transcriptômica espacial em dormência tumoral, regulação epigenética e progressão do melanoma.
+- Deconvolução do microambiente imune tumoral e mapeamento de eixos regulatórios ortólogos entre camundongo e humano.
+- Fluxos analíticos reprodutíveis em Linux, R e Python para integrar dados moleculares e experimentais.
+
+**Fundador** · atual\
+Genobit, Soluções em Dados Biológicos (startup incubada na INTEG/Unicentro). [www.genobit.net](https://www.genobit.net) · [contato@genobit.net](mailto:contato@genobit.net)
+
+**Nextflow Ambassador (Brasil)** · 2024 – atual\
+Seqera, comunidade Nextflow e nf-core.
+
+- Promoção de reprodutibilidade computacional (princípios FAIR), conteinerização e orquestração de pipelines.
+- Coordenação do projeto de extensão Hackathon nf-core (2025) e cursos práticos na UEM (2026) e na Unicentro (2025).
+
+**Pesquisador de Doutorado e Técnico de Nível II (Fundação Araucária)** · 2022 – 2026\
+Unicentro, Projeto Genomas Paraná (NAPI Genômica) e Instituto para Pesquisa do Câncer (IPEC), Guarapuava, PR.
+
+- Desenvolvimento, conteinerização e benchmarking do nf-TOSCA para detecção de variantes somáticas *tumor-only* em exomas de câncer de mama.
+- Integração clínico-genômica, interseção de bancos moleculares (OMIM, GeneCards, DisGeNET e CTD) e priorização funcional de variantes em vias de evasão da morte celular.
+- Desenho de sondas TaqMan PCR para validação experimental de variantes candidatas.
+
+**Professor Assistente I e Tutor EAD** · out/2024 – mai/2026\
+Centro Universitário Uniguairacá, Guarapuava, PR. Imunologia Clínica, Bacteriologia Clínica e Bioquímica Básica; membro do Núcleo Docente Estruturante (NDE).
+
+**Técnico de Rede de Computadores (Infraestrutura Linux)** · mar/2012 – set/2013\
+Celepar, Londrina, PR.
 
 ## Competências
 
-Nextflow, nf-core, Snakemake · NGS, variant calling, metagenômica · R, Python, Bash · Linux, HPC e computação em nuvem · Ciência de dados e estatística.
+- **Ômicas:** bulk RNA-seq, miRNA/lncRNA, transcriptômica espacial, deconvolução imune, ortologia murino-humano, WES/WGS, anotação e filtragem de variantes, enriquecimento funcional, integração multiômica e clínico-genômica, metagenômica.
+- **Programação e estatística:** R (Tidyverse, Bioconductor), Python, Bash, SQL, modelagem estatística e machine learning; noções de Rust e Julia.
+- **Pipelines e infraestrutura:** Nextflow (DSL2, nf-core), Snakemake, Docker, Singularity/Apptainer, Conda/Micromamba, renv, Git, Linux, HPC (Slurm), GCP, OCI e AWS.
+- **Bancada:** PCR, técnicas de sequenciamento, cultura microbiológica e desenho de sondas TaqMan.
+- **Idiomas:** português (nativo) e inglês científico avançado.
 
-## Publicações selecionadas
+## Software
 
+- **[nf-TOSCA](https://github.com/mateusfalco/nf-tosca)** — pipeline *tumor-only* em Nextflow DSL2 baseado no fluxo NCI-GDC DR45, com filtragem populacional brasileira (ABraOM/DNABR).
+- **DNAzip** — compressão sem perdas de FASTQ: 96,7% de redução no WGS GIAB HG002 NovaSeq 35x (374 GB para 12,5 GB). Código ainda não público.
+- **[start_bioinfo_26](https://github.com/mateusfalco/start_bioinfo_26)** — repositório educacional "Do Zero ao Pipeline".
+- **[ouroborus-hpc](https://github.com/mateusfalco/ouroborus-hpc)** — automação e configuração de fluxos em HPC.
+
+## Publicações
+
+Indicadores (dez/2026): 6 artigos revisados por pares e 1 preprint; 34 citações, índice h 2 e i10 1 (Google Scholar); 30 citações (Web of Science).
+
+- **Falco, M. L.**; de Paula Filho, A. R. P.; da Câmara Ribeiro-Dantas, M.; Dalmolin, R.; et al. nf-TOSCA: a tumor-only somatic variant calling pipeline for GDC-compatible and reproducible cancer genomics. Preprint, 2026. Submetido à *BMC Bioinformatics*.
 - **Falco, M. L.**; Ribeiro, R. R.; Carraro, E.; Figueiredo, D. L. A.; Khalil, N. M. Absolute Microbial Abundance and Causal Inference as Foundations for a One Health Roadmap in Colorectal Cancer Diagnostics. *Brazilian Archives of Biology and Technology*, v. 69, e26260111, 2026.
 - de Souza Rodrigues, M. R.; da Silva, I. M.; Leite Vacario, B. G.; …; Koike, A.; **Falco, M. L.**; Guembarovski, R. L.; et al. Genetic variants in 8-oxoguanine DNA glycosylase 1 (OGG1) and X-ray repair cross-complementing protein 1 (XRCC1) and non-genetic factors are associated with bladder cancer susceptibility and prognosis in a Brazilian population. *Journal of Toxicology and Environmental Health, Part A*, p. 1–13, 2026.
-- Rosa-Ribeiro, R.; **Falco, M. L.**; de Souza, J. S.; Okamoto, O. K.; Weinlich, R. Unraveling Zika virus-induced cell death pathways in eradicating embryonal central nervous system tumors. *Neuroscience*, 2025.
+- Rosa-Ribeiro, R.; **Falco, M. L.**; de Souza, J. S.; Okamoto, O. K.; Weinlich, R. Unraveling Zika virus-induced cell death pathways in eradicating embryonal central nervous system tumors. *Neuroscience*, v. 582, p. 126–133, 2025.
 - Silva, I. M.; Vacario, B. G. L.; …; Barcelos, G. R. M.; **Falco, M. L.**; Losi, R. GLRX2 polymorphism and oxidative stress levels impact urothelial bladder cancer outcomes. *Scientific Reports*, v. 15, 34041, 2025. doi:10.1038/s41598-025-12587-2
+- Fagundes, T. R.; Coradi, C.; Sotomayor, M. R.; Campos, A. G. H.; da Silva, L. C. F.; …; **Falco, M. L.**; et al. Mechanisms of anesthetic-induced immune dysregulation. *Anesthesiology and Perioperative Science*, v. 3, n. 3, 37, 2025.
+- **Falco, M. L.**; Huebra, M. S.; Panko, C. C.; Bringel, I. L. B.; da Cunha, N. C. S.; et al. Microbiota intestinal e sua relação com o câncer: uma revisão integrativa. *Revista CPAQV*, v. 15, p. 1, 2023.
 
-Lista completa: [Google Scholar](https://scholar.google.com/citations?user=mQW0aJYAAAAJ).
+## Formação complementar
+
+- A Hands-on Course on Machine Learning for Genomics — Max-Delbrück-Centrum (MDC), Alemanha, 2025.
+- Fundamentals of AI/ML in Precision Medicine — Stanford Deep Data Research Center, 2024.
+- Fundamentals of Data Science in Precision Medicine and Cloud Computing — Stanford Deep Data Research Center, 2024.
+- Modelos Matemáticos e Estatísticos Computacionais com Aplicações em Dados Biológicos — Escola Paranaense de Bioinformática, 2024.
+- Epigenética Inter e Transgeracional — IPEC, 2023. Conda Essentials — Anaconda Inc., 2023.
+- Genome Assembly — LaCTAD/Unicamp. Linux System Administrator e Linux Essentials — 4Linux.
+
+## Revisão por pares e atuação editorial
+
+- Revisor ad hoc: *Discover Oncology* e *Infectious Agents and Cancer* (Springer Nature); 3 revisões verificadas no Web of Science.
+- Editor científico e avaliador: Editora Pasteur e periódicos da FAMINAS.

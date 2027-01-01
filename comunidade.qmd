@@ -10,7 +10,7 @@ description: "Atuação em comunidades científicas, divulgação e eventos."
 ::: {.g-col-12 .g-col-md-4 .community-card}
 ### <i class="bi bi-diagram-3"></i> Nextflow Ambassador
 
-Promovo e apoio a adoção do [Nextflow](https://www.nextflow.io) e do ecossistema nf-core para análises reprodutíveis e escaláveis em bioinformática.
+Desde 2024, promovo no Brasil o [Nextflow](https://www.nextflow.io), o nf-core e boas práticas de reprodutibilidade (princípios FAIR), conteinerização e orquestração de pipelines.
 
 [Programa de Embaixadores ›](https://www.nextflow.io/our_ambassadors.html)
 :::
@@ -42,4 +42,17 @@ Modelo para adicionar uma palestra, curso ou minicurso:
   [Slides](link) | [Vídeo](link)
 -->
 
-Em breve.
+* **2026** · **Nextflow, nf-core e bioinformática reprodutível** — VI Semana Acadêmica de Biotecnologia, UEM.
+  [Material](https://github.com/mateusfalco/vi_sabtec_uem)
+* **2025** · **Nextflow, nf-core e bioinformática reprodutível** — Paraná Faz Ciência / XIV SPPG, Unicentro.
+  [Material (Paraná Faz Ciência)](https://github.com/mateusfalco/prfazciencia) | [Material (SPPG)](https://github.com/mateusfalco/XIV_SPPG_Unicentro)
+* **2025** · **Nextflow, nf-core e bioinformática reprodutível** — X JAI, Jornada Integrada Acadêmica, Unicentro.
+
+## Extensão universitária
+
+* **2025** · **Hackathon nf-core** — coordenação do projeto de extensão.
+
+## Revisão por pares e atuação editorial
+
+* **Revisor ad hoc** — *Discover Oncology* e *Infectious Agents and Cancer* (Springer Nature), com 3 revisões verificadas no [Web of Science](https://www.webofscience.com/wos/author/record/HSG-2698-2023).
+* **Editor científico e avaliador** — Editora Pasteur e periódicos da FAMINAS.

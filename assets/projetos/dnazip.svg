@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" role="img" aria-label="DNAzip: 374 GB para 12,5 GB">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14213d"/><stop offset="1" stop-color="#00916f"/></linearGradient></defs>
+<rect width="400" height="200" fill="url(#g)"/>
+<rect x="60" y="40" width="120" height="120" rx="10" fill="#ffffff"/><text x="120.0" y="105.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="700" font-size="13" fill="#14213d">374 GB</text><path d="M194 100 H248" stroke="#fff" stroke-opacity=".75" stroke-width="3"/><path d="M256 100 l-12 -6 v12 Z" fill="#fff" fill-opacity=".75"/><rect x="270" y="78" width="70" height="44" rx="10" fill="#ff9a3d"/><text x="305.0" y="105.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="700" font-size="13" fill="#14213d">12,5 GB</text>
+</svg>

@@ -12,7 +12,7 @@ lang: pt-BR
 
 website:
   title: "Mateus Falco"
-  description: "Cientista Biomédico, doutorando em Ciências Farmacêuticas e fundador da Genobit. Bioinformática, biologia computacional e genômica."
+  description: "Bioinformata, doutor em Ciências Farmacêuticas e fundador da Genobit. Transcriptômica, genômica do câncer, multiômica e pipelines reprodutíveis."
   site-url: https://mateusfalco.github.io
   repo-url: https://github.com/mateusfalco/mateusfalco.github.io
   favicon: assets/favicon-32.png

@@ -388,3 +388,9 @@ strong > a {
   max-width: none;
   margin: 0;
 }
+
+/* Listas da página inicial: o template jolla centraliza o texto dos itens */
+.quarto-about-jolla main li,
+main.content > section > ul > li {
+  text-align: left;
+}
