@@ -6,7 +6,7 @@
     Pipeline aberto em Nextflow DSL2 para chamada de variantes somáticas sem par
     normal, baseado no fluxo NCI-GDC DR45, com mascaramento de ruído técnico e
     filtragem por bases populacionais brasileiras (ABraOM e DNABR). Preprint
-    submetido à BMC Bioinformatics.
+    em revisão na BMC Bioinformatics.
   categories: [Pipeline, Nextflow, WES, Oncologia, Variant calling]
   path: https://github.com/mateusfalco/nf-tosca
   image: assets/projetos/tumor-only-wes.svg

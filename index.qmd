@@ -94,7 +94,7 @@ Startup de bioinformática incubada na INTEG/Unicentro.
 
 ::: {.g-col-12 .g-col-md-4 .highlight-card}
 #### <i class="bi bi-journal-text"></i> nf-TOSCA
-Pipeline *tumor-only* reprodutível e compatível com o GDC. Preprint de 2026, submetido à *BMC Bioinformatics*.
+Pipeline *tumor-only* reprodutível e compatível com o GDC. Preprint de 2026, em revisão na *BMC Bioinformatics*.
 
 [Código no GitHub ›](https://github.com/mateusfalco/nf-tosca)<br>
 [Ver publicações ›](publicacoes.qmd)

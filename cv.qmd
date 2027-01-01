@@ -76,7 +76,7 @@ Celepar, Londrina, PR.
 
 Indicadores (dez/2026): 6 artigos revisados por pares e 1 preprint; 34 citações, índice h 2 e i10 1 (Google Scholar); 30 citações (Web of Science).
 
-- **Falco, M. L.**; de Paula Filho, A. R. P.; da Câmara Ribeiro-Dantas, M.; Dalmolin, R.; et al. nf-TOSCA: a tumor-only somatic variant calling pipeline for GDC-compatible and reproducible cancer genomics. Preprint, 2026. Submetido à *BMC Bioinformatics*.
+- **Falco, M. L.**; de Paula Filho, A. R. P.; da Câmara Ribeiro-Dantas, M.; Dalmolin, R.; et al. nf-TOSCA: a tumor-only somatic variant calling pipeline for GDC-compatible and reproducible cancer genomics. Preprint, 2026. Em revisão na *BMC Bioinformatics*.
 - **Falco, M. L.**; Ribeiro, R. R.; Carraro, E.; Figueiredo, D. L. A.; Khalil, N. M. Absolute Microbial Abundance and Causal Inference as Foundations for a One Health Roadmap in Colorectal Cancer Diagnostics. *Brazilian Archives of Biology and Technology*, v. 69, e26260111, 2026.
 - de Souza Rodrigues, M. R.; da Silva, I. M.; Leite Vacario, B. G.; …; Koike, A.; **Falco, M. L.**; Guembarovski, R. L.; et al. Genetic variants in 8-oxoguanine DNA glycosylase 1 (OGG1) and X-ray repair cross-complementing protein 1 (XRCC1) and non-genetic factors are associated with bladder cancer susceptibility and prognosis in a Brazilian population. *Journal of Toxicology and Environmental Health, Part A*, p. 1–13, 2026.
 - Rosa-Ribeiro, R.; **Falco, M. L.**; de Souza, J. S.; Okamoto, O. K.; Weinlich, R. Unraveling Zika virus-induced cell death pathways in eradicating embryonal central nervous system tumors. *Neuroscience*, v. 582, p. 126–133, 2025.
